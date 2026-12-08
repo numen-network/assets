@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+
+# Wrangler local cache
+.wrangler/
+
+*.local
+.env
+.DS_Store
+
+# AI files
+.agents
+.claude
+AGENTS.md
+CLAUDE.md

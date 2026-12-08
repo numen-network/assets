@@ -1,0 +1,3 @@
+# Only these packages may run install scripts. Everything else is inert.
+allowBuilds:
+  esbuild: true
